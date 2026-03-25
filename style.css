@@ -1,0 +1,87 @@
+body {
+	background-color: palevioletred;
+	color: white;
+	font font-family: Helvetica;
+	font-size: 18px;
+}
+h1,h2,h3 {
+	font-family: Book Antiqua;
+}
+
+h1 {
+	color: whitesmoke; 
+    font-weight: 800; l
+    etter-spacing: 10px; 
+    font-size: 32px; 
+    text-transform: uppercase;
+
+}
+
+h1 {
+	color: rgb(255,255,255); 
+    font-weight: 800; l
+    etter-spacing: 10px; 
+    font-size: 32px; 
+    text-transform: uppercase;
+}
+a {
+	text-decoration: none;
+	color: blueviolet;
+}
+a:hover {
+	color:paleturquoise;
+}
+
+
+
+.container {
+	width: 800px;
+	margin: 40px auto;
+}
+.card-palevioletred { 
+	background-color: palevioletred;
+	padding:40px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+	border-radius:4px;
+	margin: 20px 0px;
+	text-align:center;
+}
+.img-circle {
+	borer-radius: 50%;
+}
+.btn-blue {
+	background-color: whitesmoke;
+	color:palevioletred;
+	padding: 12px 18px;
+	border-radius: 4px;
+}
+.btn-blue:hover {
+	background-color: violet;
+	color:whitesmoke;
+}
+.list-inline {
+	liste-style:none;
+	padding-left:0px;
+}
+.list-inline li {
+	display:inline;
+	padding:10px;
+}
+.list-inline i {
+	font-size:50px;
+	color:darkpink;
+}
+.list-inline i:hover { 
+	font-size: 50px;
+	color: whitesmoke;
+ }
+#introduction p {
+	margin-bottom: 40px;
+}
+
+
+
+
+
+
+
